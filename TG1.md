@@ -24,3 +24,9 @@
 **Fornecer informações dos cuidadores e profissionais**
 
   _- O sistema fornece aos contratantes informações a respeito das experiências dos profissionais, qualificações e indicações de quem realizará os serviços com os próximos clientes. Podendo visualizar e a partir das informações referenciadas escolher o cuidador ou profissional._
+
+
+## Diagrama de Caso de Uso
+
+![image](https://github.com/gstofanello/DevMinds/assets/126465879/f085889a-6ecb-483e-9e3e-b658f2f79515)
+
