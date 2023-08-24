@@ -1,7 +1,5 @@
 # Cenário de negócio / Concepção:
 
-# Modelo de caso de uso:
-
 **1. O problema ou oportunidade percebida;**
 
   _- O aplicativo visa a facilitação em contratar pessoas que ofereçam serviços de cuidados com idosos e pessoas portadoras de debilidades físicas, que precisam de assistência de enfermagem. Esses profissionais desempenharão suas funções como: ajudar com necessidades básicas do indivíduo cuidado, como higiene, alimentação, companhia e remédios_
@@ -25,6 +23,8 @@
 
   _- O principal objetivo do aplicativo é ser auxílio para clientes e usuário, gerar emprego e ter uma filtragem adequada e com máximo de segurança para quem contrata os serviços através do aplicativo._
  
+# Modelo de caso de uso:
+
 ## 1.Caso de uso de negócio
 
 ## 2.Caso de uso resumidos
