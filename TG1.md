@@ -13,7 +13,6 @@
 **3. A descrição sucinta do produto de software que será produzido;**
 
   _- O aplicativo visa a facilitação em contratar pessoas que ofereçam serviços de cuidados com idosos e pessoas portadoras de debilidades físicas, que precisam de assistência de enfermagem. Esses profissionais desempenharão suas funções como: ajudar com necessidades básicas do indivíduo cuidado, como higiene, alimentação, companhia e remédios que além de cuidados, são pessoas que tem sua saúde fragilizada e para isso o serviço a ser contatado envolve o fator confiança também, sendo assim esses profissionais precisarão ser cadastrados, comprovar experiência, ter indicações e principalmente está à disposição do filtro dos familiares ou pacientes que irão contratar os serviços._
-
     _Será necessário tanto o cadastro de quem oferece o serviço e de quem contrata, para que através do aplicativo sejam feitam buscas refinadas após a coleta de dados das partes interessadas. O aplicativo também oferecerá agendamento para que as partes possam se conhecer e haja um detalhamento maior do serviço a ser realizado, uma espécie de entrevista pessoal e havendo satisfação no contratante e contratado seja finalizado a contratação dos serviços. Esse aplicativo também receber como contratante clinicas que precisam de profissionais qualificados e não tenham em seu quadro de funcionários e por isso tenham acesso a essa ferramenta._
 
 **4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;**
