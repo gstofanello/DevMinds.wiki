@@ -1,6 +1,10 @@
 # Cenário de negócio / Concepção:
 
 # Modelo de caso de uso:
+![image](https://github.com/gstofanello/DevMinds/assets/126465879/ffc1e95f-4ab9-4a9b-9214-5daf206aa27d)
+![image](https://github.com/gstofanello/DevMinds/assets/126465879/d166d683-0e3b-4a2d-94b9-147b7ba30741)
+![image](https://github.com/gstofanello/DevMinds/assets/126465879/e4d111c4-88b7-40a0-b21a-6e20cfcfdd72)
+![image](https://github.com/gstofanello/DevMinds/assets/126465879/b328243e-90ad-4bb8-8e79-d3fd795eac79)
 
 ## 1.Caso de uso de negócio
 
