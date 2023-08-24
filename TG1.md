@@ -25,6 +25,8 @@
 
   _- O sistema fornece aos contratantes informações a respeito das experiências dos profissionais, qualificações e indicações de quem realizará os serviços com os próximos clientes. Podendo visualizar e a partir das informações referenciadas escolher o cuidador ou profissional._
 
+## 3.Especificação de Caso de uso
+
 
 ## 4.Diagrama de Caso de Uso
 
