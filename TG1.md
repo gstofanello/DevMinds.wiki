@@ -55,6 +55,8 @@
 
 ## 3.Especificação de Caso de uso
 
+[especificacao_caso_de_uso_aula (3).xlsx](https://github.com/gstofanello/DevMinds/files/12428922/especificacao_caso_de_uso_aula.3.xlsx)
+
 
 ## 4.Diagrama de Caso de Uso
 
