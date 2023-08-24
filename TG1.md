@@ -58,8 +58,4 @@
 
 ## 4.Diagrama de Caso de Uso
 
-![image](https://github.com/gstofanello/DevMinds/assets/126465879/5c237fd1-eba0-4c42-98ce-f7012ddebfd7)
-
-![image](https://github.com/gstofanello/DevMinds/assets/126465879/f085889a-6ecb-483e-9e3e-b658f2f79515)
-
 ![Sem título](https://github.com/gstofanello/DevMinds/assets/126465879/eb501c0a-e3df-4ec5-bf49-f68431d1429b)
