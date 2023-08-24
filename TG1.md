@@ -1,5 +1,8 @@
-## 2.Cenário de negócio, concepção do sistema e modelo de caso de uso
+# Cenário de negócio, concepção do sistema e modelo de caso de uso
 
+## 1.Caso de uso de negócio
+
+## 2.Caso de uso resumidos
 **Realizar Cadastro**
 
  _- Os familiares e cuidadores ao acessar o sistema pela primeira vez, necessitam de realizar um cadastro com informações pessoais. O sistema cadastra um reconhecimento facial e verifica se não é um robô. O sistema vai vai armazenar essas informações para futuras identificações._
