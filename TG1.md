@@ -1,4 +1,4 @@
-## ** Cenário de negócio, concepção do sistema e modelo de caso de uso**
+## Cenário de negócio, concepção do sistema e modelo de caso de uso
 
 **Realizar Cadastro**
 
