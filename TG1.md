@@ -26,6 +26,8 @@
 # Modelo de caso de uso:
 
 ## 1.Caso de uso de negócio
+![image](https://github.com/gstofanello/DevMinds/assets/126465879/0f2171d0-c474-43a2-97a3-79caffc181cd)
+
 
 ## 2.Caso de uso resumidos
 **Realizar Cadastro**
