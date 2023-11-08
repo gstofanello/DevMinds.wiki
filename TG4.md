@@ -11,3 +11,9 @@
 Padrão Controlador - 
 * Foi adicionado uma classe ContratoControle para ser a classe controladora de todos os eventos do sistema, para assim aumentar as possibilidades de reutilização e de interfaces “plugáveis”; e melhorar a visualização das atividades e operações dentro de um caso de uso.
 
+Padrão Criador -
+* Foram criadas novas instâncias a partir de classes consideradas responsáveis pela criação, Agenda cria cuidador pois agenda contem um Cuidador, Contrato tem os dados iniciais da Fatura e ContratoControle usa de forma próxima Contrato.
+
+
+Padrão Especialista da Informação - 
+* Padrão especialista da informação: foi utilizado o padrão especialista da informação pois foi solicitado tipos de planos na classe Plano.
