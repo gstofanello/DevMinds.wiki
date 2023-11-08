@@ -3,8 +3,7 @@
 * Aplique padrões GRASP para definir adequadamente responsabilidades aos objetos.
 * Descreva como os padrões foram aplicados e o motivo de sua utilização.
 
-
-![diagramSequence](https://github.com/gstofanello/DevMinds/assets/126465879/6e8372af-d9e0-449c-a120-954f05550b78)
+![DiagramSequence](https://github.com/gstofanello/DevMinds/assets/126465879/7a941254-5649-4e62-86e4-e5dcfd875740)
 
 ### Padrões GRASP utilizados
 
