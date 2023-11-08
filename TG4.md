@@ -5,3 +5,9 @@
 
 
 ![diagramSequence](https://github.com/gstofanello/DevMinds/assets/126465879/6e8372af-d9e0-449c-a120-954f05550b78)
+
+### Padrões GRASP utilizados
+
+Padrão Controlador - 
+* Foi adicionado uma classe ContratoControle para ser a classe controladora de todos os eventos do sistema, para assim aumentar as possibilidades de reutilização e de interfaces “plugáveis”; e melhorar a visualização das atividades e operações dentro de um caso de uso.
+
